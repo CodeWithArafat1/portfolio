@@ -6,6 +6,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const firaCode = Fira_Code({ subsets: ["latin"], variable: "--font-fira-code" });
 
 export const metadata: Metadata = {
+    metadataBase: new URL("https://arafatnill-portfolio.vercel.app"),
     title: "Arafat Nill | Full-Stack Developer",
     description: "I build modern, responsive and scalable web applications that deliver great user experiences.",
 };
@@ -18,8 +19,11 @@ export default function RootLayout({
     children: React.ReactNode;
 }>) {
     return (
-        <html lang="en" className="scroll-smooth ">
-            <body className={`${inter.variable} ${firaCode.variable} bg-navy text-slate antialiased selection:bg-green selection:text-navy`}>
+        <html lang="en" className="scroll-smooth" suppressHydrationWarning>
+            <body
+                suppressHydrationWarning
+                className={`${inter.variable} ${firaCode.variable} bg-navy text-slate antialiased selection:bg-green selection:text-navy`}
+            >
                 <CursorSpotlight />
                 {children}
             </body>

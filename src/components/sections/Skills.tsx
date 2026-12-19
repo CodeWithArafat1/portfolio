@@ -18,6 +18,7 @@ const skillsData = [
       "Framer Motion",
       "Redux Toolkit",
       "TanStack Query",
+      "Zustand",
       "React Hook Form",
       "Zod",
       "Axios",
@@ -78,7 +79,7 @@ const Skills = () => {
       <div>
         {skillsData.map((category, index) => (
           <motion.div
-            key={index}
+            key={category.category}
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -89,9 +90,9 @@ const Skills = () => {
               {category.category}
             </h3>
             <div className="flex flex-wrap gap-2">
-              {category.skills.map((skill, i) => (
+              {category.skills.map((skill) => (
                 <Badge
-                  key={i}
+                  key={skill}
                   variant="secondary"
                   className="text-green bg-green/10 hover:bg-green/20 rounded-full px-4 py-1.5 text-sm font-medium leading-5 border-none transition-colors"
                 >

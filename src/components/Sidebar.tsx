@@ -29,7 +29,8 @@ const Sidebar = () => {
       setActiveSection(current);
     };
 
-    window.addEventListener("scroll", handleScroll);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
@@ -107,8 +108,9 @@ const Sidebar = () => {
                           ? "text-lightest-slate"
                           : "text-slate group-hover:text-lightest-slate"
                       }`}
-                    ></span>
-                    {link.name}
+                    >
+                      {link.name}
+                    </span>
                   </Link>
                 </motion.li>
               );

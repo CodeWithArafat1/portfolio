@@ -1,5 +1,47 @@
 export const projects = [
   {
+    slug: "mishtibag",
+    title: "Mishtibag",
+    url: "https://mishtibag-client.vercel.app",
+    client: "https://github.com/arafatnills/mishtibag-client",
+    backend: "https://github.com/arafatnills/mishtibag-server",
+    image: "/images/mishtibag.png",
+    description:
+      "A full-stack bilingual (Bangla & English) specialty e-commerce platform built with Next.js 16, Express 5, Prisma 7, and PostgreSQL. Features atomic checkout pricing, flash sales, combo bundles, wholesale tiers, loyalty points, gift & time-slot delivery, courier webhooks, and a Super Admin feature-flag console.",
+    fullDescription: `Mishtibag is a production-grade seasonal food e-commerce platform (Mango, Khejur & Akher Gur, Natural Honey, and Gift Combos) architected with an isolated Admin/Super Admin backend and a static-exported bilingual storefront.
+
+Authoritative Commerce Engine: Implemented all cart totals, wholesale bulk price tiers, combo bundles, time-limited flash sales with server-time countdowns, Buy-X-Get-Y offers, promo coupons, gift wrap fees, and loyalty/referral redemptions inside atomic Prisma $transaction blocks so prices and stock remain strictly server-verified.
+
+Bangladesh Delivery & Operations: Built 64-district / 495-thana delivery fee zones, race-safe delivery date & time-slot capacity scheduling (via PostgreSQL advisory locks), single/bulk Steadfast courier booking with timing-safe webhooks, WhatsApp & Telegram operational alerts, and Meta Pixel + Conversions API deduplication.
+
+Storefront & Multi-Layer Governance: Delivered a Bangla-default / English storefront with debounced search autocomplete, Frequently Bought Together & Recently Viewed recommendations, stock Notify-Me waitlists, moderated Product Q&A, WCAG AA dynamic theme publishing, and 20 server-enforced feature flags controlled by a TOTP 2FA-protected Super Admin portal.
+`,
+    features: [
+      "Bilingual (Bangla default & English) Next.js 16 storefront with dynamic theme hydration and mobile-first UX",
+      "Express 5 + Prisma 7 (22 modular schemas) + PostgreSQL API with atomic transaction pricing & stock control",
+      "Wholesale bulk price tiers, combo bundles, time-capped flash sales, Buy-X-Get-Y offers & promo coupons",
+      "Loyalty points & referral reward ledger with delivery-triggered earn and return/cancel reversal",
+      "Gift orders (recipient address, note, hide-price invoices, paid gift wrap) & capacity-locked delivery time slots",
+      "Steadfast courier booking + timing-safe webhook tracking, bKash TrxID verification & manual order dashboard",
+      "WhatsApp & Telegram notifications, daily scheduled sales summaries, Meta CAPI tracking & Super Admin 2FA governance",
+    ],
+    tech: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "TanStack Query",
+      "Zustand",
+      "Express.js",
+      "Prisma ORM",
+      "PostgreSQL",
+      "Zod",
+      "Cloudinary",
+    ],
+    date: "December 2026",
+  },
+  {
     slug: "life-lesson",
     title: "LifeLesson",
     url: "https://lifelessons-client.vercel.app/",
@@ -73,7 +115,7 @@ Product Discovery: Implemented live search with instant autocomplete suggestions
     slug: "travelease",
     title: "TravelEase",
     url: "https://travelease-live.netlify.app/",
-    client: "http://github.com/arafatnills/TravelEase-client",
+    client: "https://github.com/arafatnills/TravelEase-client",
     backend: "https://github.com/arafatnills/TravelEase-server",
     image: "/images/TravelEase.png",
     description:

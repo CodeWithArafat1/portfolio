@@ -34,8 +34,9 @@ const About = () => {
           <b className=" text-white">PostgreSQL</b>, and{" "}
           <b className=" text-white">MongoDB</b>. I have successfully built
           scalable RESTful APIs and secure data pipelines for projects like{" "}
+          <b className=" text-white">Mishtibag</b>,{" "}
           <b className=" text-white">Digital Life Lessons</b>,{" "}
-          <b className=" text-white">NeelNir</b> and{" "}
+          <b className=" text-white">NeelNir</b>, and{" "}
           <b className=" text-white">TravelEase</b>, ensuring robust{" "}
           <b className=" text-white">CRUD </b>
           operations, <b className=" text-white">JWT </b>authentication, and

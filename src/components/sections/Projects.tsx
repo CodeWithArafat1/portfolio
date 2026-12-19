@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaExternalLinkAlt, FaGithub } from 'react-icons/fa';
+import { FaExternalLinkAlt } from 'react-icons/fa';
 import { Badge } from "@/components/ui/badge";
 import { projects } from "@/data/projects";
 import Link from 'next/link';
@@ -18,7 +18,7 @@ const Projects = () => {
                 <ul className="group/list ">
                     {projects.map((project, index) => (
                         <motion.li
-                            key={index}
+                            key={project.slug}
                             className="mb-12"
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
@@ -41,8 +41,8 @@ const Projects = () => {
                                         {project.description}
                                     </p>
                                     <ul className="mt-2 flex flex-wrap" aria-label="Technologies used">
-                                        {project.tech.map((tech, i) => (
-                                            <li key={i} className="mr-1.5 mt-2">
+                                        {project.tech.map((tech) => (
+                                            <li key={tech} className="mr-1.5 mt-2">
                                                 <Badge variant="secondary" className="text-green bg-green/10 hover:bg-green/20 rounded-full px-3 py-1 text-xs font-medium leading-5 border-none">
                                                     {tech}
                                                 </Badge>
@@ -51,10 +51,10 @@ const Projects = () => {
                                     </ul>
                                 </div>
                                 <div className="z-10 sm:order-1 sm:col-span-2">
-                                    <Link href={`/projects/${project.slug}`} className="block relative rounded border-2 border-slate/10 transition group-hover:border-slate/30 sm:order-1 sm:col-span-2 sm:translate-y-1 hover:border-green/50 overflow-hidden">
+                                    <Link href={`/projects/${project.slug}`} className="block relative rounded border-2 border-slate/10 transition group-hover:border-slate/30 sm:translate-y-1 hover:border-green/50 overflow-hidden">
                                         <Image
                                             src={project.image}
-                                            alt={project.title}
+                                            alt={`${project.title} preview`}
                                             width={600}
                                             height={300}
                                             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
